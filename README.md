@@ -44,7 +44,13 @@ Use the mdedit MCP connection's **Authenticate** action to connect your account.
 
 ### Claude Code
 
-Clone and load the plugin:
+Install from the marketplace (Claude Code 2.1.275 or later):
+
+```text
+/plugin install mdedit --marketplace mdedit-ai/mdedit-agent-plugin
+```
+
+Or clone and load the plugin locally:
 
 ```bash
 git clone https://github.com/mdedit-ai/mdedit-agent-plugin.git

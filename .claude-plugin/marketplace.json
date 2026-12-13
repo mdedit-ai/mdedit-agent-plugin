@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "mdedit",
+  "owner": {
+    "name": "mdedit.ai",
+    "email": "support@mdedit.ai",
+    "url": "https://mdedit.ai"
+  },
+  "description": "Official mdedit.ai plugin for working with Markdown documents from Claude Code.",
+  "plugins": [
+    {
+      "name": "mdedit",
+      "source": "./",
+      "description": "Create, find, revise, review, export, and explicitly publish Markdown documents with mdedit."
+    }
+  ]
+}
