@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mdedit": {
+      "type": "http",
+      "url": "https://mcp.mdedit.ai/mcp",
+      "oauth": {
+        "scopes": "openid email offline_access workspaces:read articles:read articles:write reviews:read reviews:write publishing:read publishing:write conversions:execute"
+      }
+    }
+  }
+}
