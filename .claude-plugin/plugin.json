@@ -10,6 +10,7 @@
     "url": "https://mdedit.ai"
   },
   "homepage": "https://mdedit.ai/docs/agents/claude-code",
+  "privacyPolicyUrl": "https://mdedit.ai/privacy-policy",
   "repository": "https://github.com/mdedit-ai/mdedit-agent-plugin",
   "license": "Apache-2.0",
   "keywords": [
