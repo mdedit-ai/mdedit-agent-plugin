@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "mdedit-documents",
   "displayName": "Markdown Editor by mdedit.ai",
-  "version": "0.3.3",
-  "description": "Find, create, revise, review, export, and explicitly publish your saved mdedit documents through browser OAuth and workspace-scoped access.",
+  "version": "0.3.4",
+  "description": "Find, create, edit, review, export, and organize your saved mdedit.ai documents, including moving them between folders. Publishes a public link only after you confirm.",
   "author": {
     "name": "Vivek Kumar Maskara",
     "email": "support@mdedit.ai",
